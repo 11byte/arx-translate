@@ -1,17 +1,15 @@
-# ARX Translate – Offline Document Translator
+# ⤨ 🗺 ARX Translate – Offline Document Translator
 
 ARX Translate is a fully offline translation tool designed to translate Russian documents (PDF, DOCX, TXT) into English or Hindi using local NLP models. The system uses a React + Vite frontend and a Python Flask backend with offline MarianMT models for translation and PyMuPDF/Tesseract for text extraction.
 
-# 🚀 Project Setup Guide
+# Project Setup Guide
 
-## 📁 Frontend Setup (React + Vite)
+## Frontend Setup (React + Vite)
 
 ```bash
 cd frontend
 npm install
 ```
-
-````
 
 ### Start Frontend
 
@@ -19,9 +17,7 @@ npm install
 npm run dev
 ```
 
----
-
-## 🧠 Backend Setup (Flask + MarianMT Model)
+## Backend Setup (Flask + MarianMT Model)
 
 ### 1. Install dependencies
 
@@ -54,9 +50,7 @@ Backend will now run on:
 http://127.0.0.1:8000
 ```
 
----
-
-# 📂 Folder Structure
+# Folder Structure
 
 ```
 arx-translate/
@@ -81,4 +75,3 @@ arx-translate/
 └── README.md
 ```
 
-````
